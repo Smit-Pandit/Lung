@@ -1,0 +1,8 @@
+# Extra packages for notebooks/ and scripts/.
+# Install on top of requirements-densenet.txt and/or requirements-clip.txt.
+jupyter
+kagglehub
+matplotlib
+pandas
+scikit-learn
+tqdm

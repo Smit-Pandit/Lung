@@ -1,0 +1,7 @@
+* text=auto
+*.keras binary
+*.pt binary
+*.pth binary
+*.npy binary
+*.npz binary
+*.png binary

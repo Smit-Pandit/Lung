@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import streamlit as st
 import tensorflow as tf
 import numpy as np
@@ -7,7 +9,10 @@ from PIL import Image
 # CONFIG
 # =========================================================
 
-MODEL_PATH = "model2.keras"
+MODEL_PATH = (
+    Path(__file__).resolve().parents[1]
+    / "models" / "densenet" / "densenet121_4class.keras"
+)
 
 CLASS_NAMES = [
     "Corona Virus Disease",
@@ -54,7 +59,7 @@ st.markdown("""
     .result-box {
         padding: 20px;
         border-radius: 12px;
-        background-color: #f5f5f5;
+        border: 1px solid rgba(128, 128, 128, 0.35);
         text-align: center;
         margin-top: 20px;
     }
@@ -116,7 +121,7 @@ if uploaded_file is not None:
     st.image(
         image,
         caption="Uploaded X-Ray",
-        use_container_width=True
+        width="stretch"
     )
 
     # Resize
@@ -184,4 +189,8 @@ st.markdown("---")
 
 st.caption(
     "Deep learning model: DenseNet121 | Input size: 224×224"
+)
+
+st.caption(
+    "Research/educational prototype. Not a medical diagnosis."
 )
