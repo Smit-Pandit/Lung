@@ -1,92 +1,28 @@
-# =========================
 # Python
-# =========================
 __pycache__/
 *.py[cod]
-*$py.class
-
-# =========================
-# Virtual environments
-# =========================
+.ipynb_checkpoints/
 .venv/
 venv/
 env/
-ENV/
-*.env
 
-# Conda
-.conda/
-conda-env/
-
-# =========================
-# Jupyter
-# =========================
-.ipynb_checkpoints/
-
-# =========================
-# Datasets
-# =========================
+# Datasets (download separately, see README)
 data/
-dataset/
-datasets/
-*.zip
-*.7z
-*.tar
-*.tar.gz
 
-# CheXpert / large image datasets
-chexpert/
-CheXpert/
-Lung\ Disease\ Dataset/
+# Superseded files kept locally only
+_archive/
 
-# =========================
-# Trained models
-# =========================
-*.h5
-*.keras
-*.hdf5
-*.ckpt
+# Weights over GitHub's 100 MB file limit
+*.safetensors
 checkpoints/
-models/
-saved_model/
 
-# =========================
-# TensorFlow
-# =========================
-logs/
-tensorboard/
-**/events.out.tfevents.*
-
-# =========================
-# Experiment outputs
-# =========================
-results/
-outputs/
-runs/
-predictions/
-
-# =========================
-# Python tooling
-# =========================
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# =========================
-# IDE / Editor
-# =========================
-.vscode/
-.idea/
-
-# =========================
-# OS files
-# =========================
-.DS_Store
-Thumbs.db
-
-# =========================
 # Secrets
-# =========================
 .env
 .env.*
 kaggle.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
