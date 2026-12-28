@@ -19,12 +19,15 @@ Each has its own Streamlit app.
 
 Python 3.11 or newer. Run all commands from the repository root.
 
+```bash
+pip install -r requirements.txt
+```
+
 ### DenseNet app
 
 The model is included in the repository.
 
 ```bash
-pip install -r requirements-densenet.txt
 streamlit run apps/densenet_app.py
 ```
 
@@ -33,7 +36,6 @@ streamlit run apps/densenet_app.py
 The fine-tuned weights (605 MB) are over GitHub's file size limit, so they are not in the repository. Get `model.safetensors` from this repository's Releases page and put it in `models/clip/finetuned/`, then:
 
 ```bash
-pip install -r requirements-clip.txt
 streamlit run apps/clip_app.py
 ```
 
@@ -102,7 +104,7 @@ scripts/
 docs/screenshots/
 ```
 
-Notebooks and training scripts also need `requirements-notebooks.txt`. Notebook 10 uses TensorFlow CLIP, which needs its own environment; its first cell installs the versions. Notebooks 01 and 02 explore CheXpert, which the final models do not use.
+`requirements.txt` also covers the notebooks and training scripts, except notebook 10, which uses TensorFlow CLIP and needs its own environment; its first cell installs the versions. Notebooks 01 and 02 explore CheXpert, which the final models do not use.
 
 ## License
 
